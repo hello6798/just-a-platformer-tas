@@ -2,16 +2,27 @@
 
 ## Keybinds
 f: step frame
+
 v: step frame count (warns at 100000 and above for hopefully obvious reasons)
+
 q: set fps (doesn't work while unpaused for safety)
+
 i: save state
+
 o: load state
+
 p: pause/unpause
+
 t: time speed (will autopause if more than a hundred "frames" have been simulated in a single frame to prevent high fps crashes)
+
 e: exports
+
 g: sets ghost iteration count
+
 y: calculates the fps needed to get to a certain y value in a certain amount of steps
+
 x: calculates the fps needed to get to a certain x value in a single subframe assuming |dx|<1 (I actually had to calculate this myself this time)
+
 0-9: sets save state
 
 ## AI Disclosure
