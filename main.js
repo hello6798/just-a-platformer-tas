@@ -1014,6 +1014,7 @@ function handleRelease(key) {
   controlEl.innerHTML = text;
 }
 document.addEventListener("keyup", function (input) {
+  if(mode==="playback") return;
   let key = input.code;
   handleRelease(key);
 });
@@ -1580,7 +1581,7 @@ async function nextFrame(timeStamp, recursion = false, draw = true) {
           respawn();
       }
       // triggers
-      if (false && !player.triggers.includes(-1)) {
+      if (!player.triggers.includes(-1)) {
         levels[9][5][5] = 0;
         levels[9][5][4] = 0;
         levels[9][5][2] = 0;
@@ -1597,7 +1598,7 @@ async function nextFrame(timeStamp, recursion = false, draw = true) {
         levels[9][10][1] = 6;
         levels[9][13][1] = 7;
       }
-      if (false && !player.triggers.includes(-2)) {
+      if (!player.triggers.includes(-2)) {
         levels[9][7][5] = 0;
         levels[9][7][4] = 0;
         levels[9][7][2] = 0;
@@ -1608,7 +1609,7 @@ async function nextFrame(timeStamp, recursion = false, draw = true) {
         levels[9][7][2] = 16;
         levels[9][7][1] = 13;
       }
-      if (false && !player.triggers.includes(-3)) {
+      if (!player.triggers.includes(-3)) {
         levels[9][10][2] = 1;
         levels[9][10][3] = 1;
         levels[9][10][5] = 1;
