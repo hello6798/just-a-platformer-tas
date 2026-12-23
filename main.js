@@ -610,7 +610,7 @@ let uiHTML = `
     <div style="overflow-x: hidden; overflow-y:scroll;scrollbar-width: none;position: absolute; bottom: 0px; right:5px; width: 250px; height: 280px; background-color:black;"id = "logs"></div>
     <code style="bottom: 280px; right: 5px; background-color:#DDDDDD; color: black; display: none;" id="savesHeader">Save Manager: </code>
     <div style="overflow: auto;display: none; position: absolute; bottom: 0px; right:5px; width: 250px; height: 280px; background-color:#DDDDDD;"id = "saves">
-      <button id="addsave">Add Save</button><button id="importsave">Import Save</button><br>
+      <button id="addsave">Add Save</button><button id="importsave">Import Save</button><button id="resetstate">Reset State</button><br>
     </div>`;
 let TASui = document.createElement("div");
 TASui.setAttribute("id", "TasUI")
@@ -733,6 +733,13 @@ function renderSave(name) {
 if (savesObj) {
   for (let name in savesObj) {
     renderSave(name);
+  }
+  document.getElementById("resetstate").onclick = function () {
+    const warning = confirm("Are you sure you want to reset your state?");
+    if(!warning) return;
+    revert("initial",true);
+    gameSpeed = 0;
+    mode = "record";
   }
   document.getElementById("addsave").onclick = function () {
     let name = prompt("Name");
