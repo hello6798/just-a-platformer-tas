@@ -647,7 +647,7 @@ let savesObj;
     saves = localStorage.getItem("saves");
     if (saves === null) {
       localStorage.setItem("saves", "{}");
-      saves = {};
+      saves = "{}";
     }
   } catch (e) {
     log("Localstorage is nonfunctional. Check console.")
