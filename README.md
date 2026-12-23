@@ -1,4 +1,4 @@
-# TAS (not ported over yet)
+# TAS (not ported for editor yet)
 
 ## Keybinds
 f: step frame
