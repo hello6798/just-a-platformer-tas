@@ -2222,7 +2222,7 @@ window.addEventListener("keydown", (e) => {
     leftOverDt += intendedFrames * 1000 / fps;
   }
   if (e.key == "g")
-    ghostIterations = Math.min(0, Number(prompt("New amount of ghost iterations (max: 100):")));
+    ghostIterations = Math.min(100, Math.max(0,Number(prompt("New amount of ghost iterations (max: 100):"))));
   if (e.key == "y") {
     let yNew = +prompt("target y", player.y);
     if (Number.isNaN(yNew)) return;
