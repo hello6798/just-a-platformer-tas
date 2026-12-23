@@ -1551,7 +1551,7 @@ async function nextFrame(timeStamp, recursion = false, draw = true) {
                     player.y = 0;
                     player.x = blockSize * levels[player.currentLevel].findIndex((x) => x[0][0] == -1 && x[0][1] == warpId) + ((player.x + blockSize) % blockSize);
                   }
-                  updateAudio();
+                  if(draw) updateAudio();
                   if (player.currentLevel === 8) {
                     player.triggers = player.triggers.filter(x => x < 0);
                   }
@@ -2136,6 +2136,7 @@ function saveState(state = "0") {
     camx,
     camy,
     noFriction, // Fun fact: This noFriction used to actually desync my TAS regarding ghostiterations because it was separate, thank you TheTastyPi for this.
+    branchInProgress,
     fps
   };
 }
