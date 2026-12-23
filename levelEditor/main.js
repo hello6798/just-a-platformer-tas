@@ -1,3 +1,4 @@
+alert("Not implemented yet");
 const player = {
   currentSave: undefined,
   autoSave: true,

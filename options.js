@@ -61,12 +61,6 @@ if (options.darkMode)
   }
 `;
 
-document.getElementById("spawnDelay").value = options.spawnDelay;
-
-document.getElementById("spawnDelay").addEventListener("input", function () {
-  updateOption("spawnDelay", this.value);
-});
-
 document.getElementById("volume").value = options.volume;
 
 document.getElementById("volume").addEventListener("input", function () {

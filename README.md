@@ -5,7 +5,7 @@ f: step frame
 
 v: step frame count (warns at 100000 and above for hopefully obvious reasons)
 
-q: set fps (doesn't work while unpaused for safety)
+q: set fps
 
 i: save state
 
@@ -13,9 +13,11 @@ o: load state
 
 p: pause/unpause
 
-t: time speed (will autopause if more than a hundred "frames" have been simulated in a single frame to prevent high fps crashes)
+ctrl+p: switch between record and playback (useful for loading saves to play them back instead)
 
-e: exports
+t: time speed (halts when too many steps happen)
+
+e: exports inputs (ctrl+e for video export)
 
 g: sets ghost iteration count
 
@@ -25,8 +27,12 @@ x: calculates the fps needed to get to a certain x value in a single subframe as
 
 0-9: sets save state
 
+m: Add a message visible in the video.
+
+Semicolon: Change menu between logs and input save manager.
+
 ## AI Disclosure
-AI **WAS** used in the making of some features. Primarily video exporting, representing the calculation for the y value, and the minified stringifier. AI was used in no other feature additions.
+AI **WAS** used in the making of some features. Primarily video exporting and representing the calculation for the y value. AI was used in no other feature additions as of this version.
 
 # just a platformer (original readme)
 

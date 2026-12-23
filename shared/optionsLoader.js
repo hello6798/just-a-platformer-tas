@@ -9,7 +9,7 @@ const options = {
   ...defaultOptions,
   ...JSON.parse(localStorage.getItem("just-some-options") ?? "{}")
 };
-if (options.timer) document.getElementById("timer").style.display = "block";
+document.getElementById("timer").style.display = "block";
 if (options.darkMode) {
   let bg;
   switch (diff) {
