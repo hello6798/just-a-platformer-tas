@@ -2148,7 +2148,7 @@ window.addEventListener("keydown", (e) => {
     revert(state, true);
   }
   if (e.key == "e"&&!e.ctrlKey) {
-    const stringInputs = miniStringify(inputs);
+    const stringInputs = JSON.stringify(inputs);
     navigator.clipboard.writeText(stringInputs).then(() => {
       log("successfully copied");
     }
